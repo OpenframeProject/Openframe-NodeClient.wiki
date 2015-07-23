@@ -1,6 +1,9 @@
-### Setup
+## Setup
 
 Setting up a display to be an **openframe** is fairly easy (and we will continue to make it easier!).
+
+### First Thing's First
+Openframe is just starting out. We'll be continuing to improve the documentation and guides as we move forward, and things will continue to change... stay tuned!
 
 #### Dependencies
 
