@@ -9,7 +9,14 @@ Setting up a display to be an **openframe** is fairly easy (and we will continue
 
 #### Dependencies
 
-Make sure you have Node.js installed.
+The plan is to stick all the necessary deps into an install.sh script that will automate the setup. For now, I'm documenting here.
+
+Install node. Following the guide from Adafruit:
+
+```bash
+$ curl -sLS https://apt.adafruit.com/add | sudo bash
+$ sudo apt-get install node
+```
 
 On Linux, install chromium. For the Raspberry Pi running Debian:
 
@@ -51,4 +58,3 @@ $ node frame.js -u jonwohl -f Home -d openframe.io
 The presence of the `-c` flag will force the system to try to open the frame using Chromium instead of whatever the default browser is. At present, on linux Chromium is a required dependency, and will be used regardless of the `-c` flag.
 
 The presence of the `-r` flag will reset the frame, causing the server to treat it as if it is an entirely new frame.
-
