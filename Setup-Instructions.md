@@ -9,9 +9,9 @@ Setting up a display to be an **openframe** is fairly easy (and we will continue
 
 #### Dependencies
 
-The plan is to stick all the necessary deps into an install.sh script that will automate the setup. For now, I'm documenting here.
+The plan is to stick all the necessary deps into an install.sh script that will automate the setup. For now, we're documenting here.
 
-Install node. Following the guide from Adafruit:
+First, install node. Following the [guide from Adafruit](https://learn.adafruit.com/node-embedded-development/installing-node-dot-js):
 
 ```bash
 $ curl -sLS https://apt.adafruit.com/add | sudo bash
