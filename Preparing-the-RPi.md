@@ -7,3 +7,9 @@ Following the guide from Adafruit:
 $ curl -sLS https://apt.adafruit.com/add | sudo bash
 $ sudo apt-get install node
 ```
+
+## Install Chromium
+
+```bash
+$ sudo apt-get install chromium
+```
