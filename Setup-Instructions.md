@@ -40,10 +40,12 @@ Install the npm dependencies.
 $ npm install
 ```
 
-You should now be able to run the client (see Usage).
+You should now be able to run the client.
 
 
 ### Usage
+
+> NOTE: The frame.js script run below uses xinit to start an xserver windows session. You cannot run the script while logged into the linux desktop environment -- instead, you _must_ run the script from the main linux command line interface. If you're RPi is setup to boot to the desktop environment, log out before running the following commands.
 
 ```bash
 $ node frame.js -u username -f framename [-d domain] [-c] [-r]
